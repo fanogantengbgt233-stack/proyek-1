@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#00b4db,#0083b0);
+      color:white;
+      text-align:center;
+    }
+
+    nav{
+      background: rgba(0,0,0,0.3);
+      padding:20px;
+      position: sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:15px;
+      font-size:18px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    .container{
+      padding:80px 20px;
+    }
+
+    img{
+      width:200px;
+      height:200px;
+      border-radius:50%;
+      border:5px solid white;
+      margin-bottom:20px;
+      box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    p{
+      font-size:20px;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:15px 30px;
+      background:white;
+      color:#0083b0;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:yellow;
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="profil.html">Profil</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <div class="container">
+    <img src="foto1.jpg.jfif" alt="Foto">
+    
+    <h1>Welcome</h1>
+
+    <p>
+      Selamat datang di website profil diri Fano.
+      Website ini dibuat menggunakan HTML dan CSS
+      dengan desain modern dan menarik.
+    </p>
+
+    <a href="profil.html" class="btn">Lihat Profil</a>
+  </div>
+
+</body>
+</html>

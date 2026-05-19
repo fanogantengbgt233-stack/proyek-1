@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:linear-gradient(135deg,#8e2de2,#4a00e0);
+      color:white;
+    }
+
+    nav{
+      background:rgba(0,0,0,0.3);
+      padding:20px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:15px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:yellow;
+    }
+
+    .container{
+      width:90%;
+      max-width:500px;
+      background:rgba(255,255,255,0.1);
+      margin:50px auto;
+      padding:40px;
+      border-radius:20px;
+      backdrop-filter:blur(10px);
+      box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    input, textarea{
+      width:100%;
+      padding:15px;
+      margin:10px 0;
+      border:none;
+      border-radius:10px;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:10px;
+      background:yellow;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:white;
+      transform:scale(1.03);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="profil.html">Profil</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <div class="container">
+    <h1>Hubungi Saya</h1>
+
+    <form>
+      <input type="text" placeholder="Masukkan Nama">
+      <input type="email" placeholder="Masukkan Email">
+      <textarea rows="5" placeholder="Tulis Pesan"></textarea>
+
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </div>
+
+</body>
+</html>
